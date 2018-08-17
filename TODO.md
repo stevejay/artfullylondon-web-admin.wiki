@@ -1,5 +1,5 @@
 - Once Cypress lands the rewritten network layer mocking, rework the e2e tests to use it. Also try again programmatically logging into the app in each test.
-- If I run reg suit locally against a custom config file, it doesn't seem to pick up that config file command line arg. So I have to run it like so, replacing the two `!!REPLACE!!` placeholders:
+- If I run reg suit locally against a custom config file, it doesn't seem to pick up that config file command line arg. So I have to run it like so, replacing the two `!!REPLACE!!` placeholders (and the final command is available as `yarn screenshot:local`):
 ```bash
 export REG_SUIT_CLIENT_ID=!!REPLACE!!
 export REG_SUIT_S3_BUCKET=!!REPLACE!!
