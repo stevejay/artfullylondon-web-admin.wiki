@@ -44,13 +44,13 @@ import { withViewport } from "@storybook/addon-viewport";
 - Why no descriptionCredit on almeida and british libary/museum pics?
 - I'll need to use mapbox-gl but it is a huge library - use [react-loadable](https://github.com/jamiebuilds/react-loadable) to include it only on the venue and event edit pages.
 - Look into https://www.graph.cool/
-- Look into https://onsen.io/react/
-- Look into https://react.semantic-ui.com/
-- Look into https://ant.design/
+- Look into https://onsen.io/react/ (6,650 stars)
+- Look into https://react.semantic-ui.com/ (7,623 stars)
+- Look into https://ant.design/ (32,260 stars)
 - Look into [material ui](https://github.com/mui-org/material-ui) (39,435 stars)
-- Look into [smooth-ui](https://www.npmjs.com/package/smooth-ui)
+- Look into [smooth-ui](https://www.npmjs.com/package/smooth-ui) (679 stars)
 - Look into [zendesk](https://garden.zendesk.com/react-components/)(314 stars)
-- Look into [shopify polaris](https://polaris.shopify.com/components/component-status)
+- Look into [shopify polaris](https://polaris.shopify.com/components/component-status) (1,681 stars)
 - Look into [auth0 cosmos](https://auth0-cosmos.now.sh/docs/#/component/badge) (237 stars)
 - Look into [blueprint](https://blueprintjs.com/) (10,473 stars)
 - Starting point css styles: [skeleton](http://getskeleton.com/)
