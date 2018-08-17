@@ -4,6 +4,7 @@
 export REG_SUIT_CLIENT_ID=!!REPLACE!!
 export REG_SUIT_S3_BUCKET=!!REPLACE!!
 rm -r __screenshots__/* && yarn screenshot && reg-suit sync-expected && reg-suit compare
+    - However, there are anti-aliasing issues between platforms so images get flagged locally as changed when they actually are logically identical :/
 ```
 - When Storybook v4 is release, I can use the withViewport decorator to set viewports for individual stories:
 ```js
