@@ -12,14 +12,13 @@ import { withViewport } from "@storybook/addon-viewport";
 .addDecorator(withViewport("iphone6"))
 ```
 - Fix major issue with app updates not being caught by serviceworker.
+  - [Good idea](https://zach.codes/handling-client-side-app-updates-with-service-workers/) of checking for swUpdate on router navigation
 - This looks a very interesting addition to final form: https://www.npmjs.com/package/react-schema-final-form
 - Add `yarn audit` when it is released.
 - React error boundaries.
 - Circle CI:
   - linting
     https://groundberry.github.io/development/2017/06/11/create-react-app-linting-all-the-things.html
-- Good idea of checking for swUpdate on router navigation:
-  https://zach.codes/handling-client-side-app-updates-with-service-workers/
 - Grommet
   - Upgrade from v2 beta to v2 rc when it is released.
 - Remove unused packages (mainly dev dependencies: jest-styled-components; ...).
