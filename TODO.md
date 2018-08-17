@@ -47,7 +47,15 @@ import { withViewport } from "@storybook/addon-viewport";
 - Look into https://onsen.io/react/
 - Look into https://react.semantic-ui.com/
 - Look into https://ant.design/
+- Look into [material ui](https://github.com/mui-org/material-ui) (39,435 stars)
 - Look into [smooth-ui](https://www.npmjs.com/package/smooth-ui)
+- Look into [zendesk](https://garden.zendesk.com/react-components/)(314 stars)
+- Look into [shopify polaris](https://polaris.shopify.com/components/component-status)
+- Look into [auth0 cosmos](https://auth0-cosmos.now.sh/docs/#/component/badge) (237 stars)
+- Look into [blueprint](https://blueprintjs.com/) (10,473 stars)
+- Starting point css styles: [skeleton](http://getskeleton.com/)
+- Look into [reactivesearch](https://opensource.appbase.io/reactive-manual/), a react UI library for Elasticsearch
+- Gov.uk accessibility: https://github.com/alphagov/govuk-frontend/
 - Container (data fetching), Handler, Presentation? Although DA mentions data _and_ behavior for containers.
 - Think about creating a general final-forms error form component, like this one:
 ```js
