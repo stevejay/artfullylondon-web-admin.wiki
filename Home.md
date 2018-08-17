@@ -1,6 +1,12 @@
 ## TODO
 
 - Once Cypress lands the rewritten network layer mocking, rework the e2e tests to use it. Also try again programmatically logging into the app in each test.
+- When Storybook v4 is release, I can use the withViewport decorator to set viewports for individual stories:
+```js
+import { withViewport } from "@storybook/addon-viewport";
+...
+.addDecorator(withViewport("iphone6"))
+```
 - Fix major issue with app updates not being caught by serviceworker.
 - Look into [react final form](https://github.com/final-form/react-final-form) instead of formik.
   - This looks a very interesting addition: https://www.npmjs.com/package/react-schema-final-form
