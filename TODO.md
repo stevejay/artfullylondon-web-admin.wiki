@@ -1,7 +1,9 @@
 - Once Cypress lands the rewritten network layer mocking, rework the e2e tests to use it. Also try again programmatically logging into the app in each test.
-- If I run reg suit locally against a custom config file, it doesn't seem to pick up that config file command line arg. So I have to run it like so, replacing the two `<!!REPLACE!!>` placeholders:
+- If I run reg suit locally against a custom config file, it doesn't seem to pick up that config file command line arg. So I have to run it like so, replacing the two `!!REPLACE!!` placeholders:
 ```bash
-REG_SUIT_CLIENT_ID=<!!REPLACE!!> REG_SUIT_S3_BUCKET=<!!REPLACE!!> rm -r __screenshots__/* && yarn screenshot && reg-suit sync-expected && reg-suit compare
+export REG_SUIT_CLIENT_ID=!!REPLACE!!
+export REG_SUIT_S3_BUCKET=!!REPLACE!!
+rm -r __screenshots__/* && yarn screenshot && reg-suit sync-expected && reg-suit compare
 ```
 - When Storybook v4 is release, I can use the withViewport decorator to set viewports for individual stories:
 ```js
