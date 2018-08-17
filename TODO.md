@@ -31,7 +31,6 @@ import { withViewport } from "@storybook/addon-viewport";
   - It will support the ability to preprocess queries using graphql-tag/loader, but I'll have to see if Storybook picks it up.
 - Look into something like this: https://github.com/Decisiv/styled-components-modifiers
 - Use flow enums for the types?
-- See if a submit-on-Enter fix appears for Formix FastField
 - Why no descriptionCredit on almeida and british libary/museum pics?
 - I'll need to use mapbox-gl but it is a huge library - use [react-loadable](https://github.com/jamiebuilds/react-loadable) to include it only on the venue and event edit pages.
 - Look into https://www.graph.cool/
