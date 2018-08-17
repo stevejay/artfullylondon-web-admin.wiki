@@ -1,5 +1,3 @@
-## TODO
-
 - Once Cypress lands the rewritten network layer mocking, rework the e2e tests to use it. Also try again programmatically logging into the app in each test.
 - When Storybook v4 is release, I can use the withViewport decorator to set viewports for individual stories:
 ```js
