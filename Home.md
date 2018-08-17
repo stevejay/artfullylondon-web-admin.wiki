@@ -1,4 +1,4 @@
-TODO
+## TODO
 
 - Once Cypress lands the rewritten network layer mocking, rework the e2e tests to use it. Also try again programmatically logging into the app in each test.
 - Fix major issue with app updates not being caught by serviceworker.
@@ -31,3 +31,15 @@ TODO
 - Look into https://ant.design/
 - Look into [smooth-ui](https://www.npmjs.com/package/smooth-ui)
 - Container (data fetching), Handler, Presentation? Although DA mentions data _and_ behavior for containers.
+- Think about creating a general final-forms error form component, like this one:
+```js
+const Error = ({ name }) => (
+  <Field
+    name={name}
+    subscription={{ touched: true, error: true }}
+    render={({ meta: { touched, error } }) =>
+      touched && error ? <span>{error}</span> : null
+    }
+  />
+)
+```
