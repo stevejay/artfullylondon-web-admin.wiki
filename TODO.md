@@ -69,3 +69,4 @@ const Error = ({ name }) => (
   />
 )
 ```
+- [Gatsby vs. nextjs](https://www.gatsbyjs.org/blog/2017-10-03-smartive-goes-gatsby/)
