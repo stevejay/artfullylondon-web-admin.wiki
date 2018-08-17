@@ -6,6 +6,16 @@ export REG_SUIT_S3_BUCKET=!!REPLACE!!
 rm -r __screenshots__/* && yarn screenshot && reg-suit sync-expected && reg-suit compare
     - However, there are anti-aliasing issues between platforms so images get flagged locally as changed when they actually are logically identical :/
 ```
+- Add in field-level subscription for final form, e.g.:
+```
+  { // FieldSubscription: the list of values you want to be updated about
+    active: true,
+    dirty: true,
+    touched: true,
+    valid: true,
+    value: true
+  }
+```
 - When Storybook v4 is release, I can use the withViewport decorator to set viewports for individual stories:
 ```js
 import { withViewport } from "@storybook/addon-viewport";
