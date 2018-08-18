@@ -1,6 +1,9 @@
 - Make the Tag component change
 - Add [lighthouse](https://developers.google.com/web/tools/lighthouse/) to CI?
     - https://github.com/ebidel/lighthouse-badge
+    - icons in manifest at least 192px for user to be prompted to install webapp. (512px for custom splashscreen)
+    - bold green text headings have color contrast issue
+    - add 'no crawl' robots.txt
 - Once Cypress lands the rewritten network layer mocking, rework the e2e tests to use it. Also try again programmatically logging into the app in each test.
 - If I run reg suit locally against a custom config file, it doesn't seem to pick up that config file command line arg. So I have to run it like so, replacing the two `!!REPLACE!!` placeholders (and the final command is available as `yarn screenshot:local`):
 ```bash
