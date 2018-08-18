@@ -1,4 +1,4 @@
-- Remove swivel.
+- Make the Tag component change.
 - Add [lighthouse](https://developers.google.com/web/tools/lighthouse/) to CI?
     - https://github.com/ebidel/lighthouse-badge
 - Once Cypress lands the rewritten network layer mocking, rework the e2e tests to use it. Also try again programmatically logging into the app in each test.
