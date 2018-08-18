@@ -1,4 +1,5 @@
-- Make the Tag component change.
+- Change sw minutes to hours
+- Make the Tag component change
 - Add [lighthouse](https://developers.google.com/web/tools/lighthouse/) to CI?
     - https://github.com/ebidel/lighthouse-badge
 - Once Cypress lands the rewritten network layer mocking, rework the e2e tests to use it. Also try again programmatically logging into the app in each test.
@@ -25,8 +26,7 @@ import { withViewport } from "@storybook/addon-viewport";
 ...
 .addDecorator(withViewport("iphone6"))
 ```
-- Fix major issue with app updates not being caught by serviceworker.
-  - [Good idea](https://zach.codes/handling-client-side-app-updates-with-service-workers/) of checking for swUpdate on router navigation
+- [Good idea](https://zach.codes/handling-client-side-app-updates-with-service-workers/) of checking for sw update on router navigation
 - This looks a very interesting addition to final form: https://www.npmjs.com/package/react-schema-final-form
 - Add `yarn audit` when it is released.
 - React error boundaries.
