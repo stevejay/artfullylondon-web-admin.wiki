@@ -1,5 +1,5 @@
 - Make the Tag component change
-- Add [lighthouse](https://developers.google.com/web/tools/lighthouse/) to CI?
+- Add [lighthouse](https://developers.google.com/web/tools/lighthouse/) to CI? ([guide here](https://offbyone.tech/lighthouse-circleci/))
     - https://github.com/ebidel/lighthouse-badge
     - icons in manifest at least 192px for user to be prompted to install webapp. (512px for custom splashscreen)
     - bold green text headings have color contrast issue
