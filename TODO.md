@@ -1,4 +1,5 @@
 - Make the Tag component change
+- React error boundaries
 - Add [lighthouse](https://developers.google.com/web/tools/lighthouse/) to CI? ([guide here](https://offbyone.tech/lighthouse-circleci/))
     - https://github.com/ebidel/lighthouse-badge
     - bold green text headings have color contrast issue
@@ -28,15 +29,12 @@ import { withViewport } from "@storybook/addon-viewport";
 ```
 - [Good idea](https://zach.codes/handling-client-side-app-updates-with-service-workers/) of checking for sw update on router navigation
 - This looks a very interesting addition to final form: https://www.npmjs.com/package/react-schema-final-form
-- Add `yarn audit` when it is released.
-- React error boundaries.
+- Add `yarn audit` when it is released
 - Circle CI:
   - linting
     https://groundberry.github.io/development/2017/06/11/create-react-app-linting-all-the-things.html
 - Grommet
-  - Upgrade from v2 beta to v2 rc when it is released.
-- Remove unused packages (mainly dev dependencies: jest-styled-components; ...).
-- Improve this readme.
+  - Upgrade from v2 beta to v2 rc when it is released
 - Date FNS v2:
   - The alpha docs for it are [here](https://date-fns.org/v2.0.0-alpha.11/docs/parse).
 - create-react-app v2:
@@ -59,7 +57,6 @@ import { withViewport } from "@storybook/addon-viewport";
 - Starting point css styles: [skeleton](http://getskeleton.com/)
 - Look into [reactivesearch](https://opensource.appbase.io/reactive-manual/), a react UI library for Elasticsearch
 - Gov.uk accessibility: https://github.com/alphagov/govuk-frontend/
-- Container (data fetching), Handler, Presentation? Although DA mentions data _and_ behavior for containers.
 - Think about creating a general final-forms error form component, like this one:
 ```js
 const Error = ({ name }) => (
