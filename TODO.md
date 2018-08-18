@@ -1,4 +1,5 @@
 - Change sw minutes to hours
+- Check 'direction' of recompose's compose HOC
 - Make the Tag component change
 - Add [lighthouse](https://developers.google.com/web/tools/lighthouse/) to CI?
     - https://github.com/ebidel/lighthouse-badge
